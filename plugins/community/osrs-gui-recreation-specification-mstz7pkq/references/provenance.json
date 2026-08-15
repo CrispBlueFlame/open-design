@@ -1,0 +1,19 @@
+{
+  "candidateId": "818da3cb-a09b-474f-8119-b420b3d06da7",
+  "projectId": "dfc600c0-1b29-45f0-ace5-b40e42234e48",
+  "runId": "ff25169c-611e-4b2f-94a1-932060b01cf3",
+  "conversationId": "f9b26b24-b0f0-4b97-88b1-53e9e809f633",
+  "provenance": {
+    "summary": "Detected from osrs-gui-spec.md after a successful run.",
+    "detectedAt": 1786774171982
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "osrs-gui-spec.md",
+      "label": "osrs-gui-spec.md",
+      "size": 26009,
+      "copied": true
+    }
+  ]
+}

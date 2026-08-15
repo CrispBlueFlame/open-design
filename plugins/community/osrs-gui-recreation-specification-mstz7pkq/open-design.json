@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "osrs-gui-recreation-specification-mstz7pkq",
+  "title": "OSRS GUI Recreation Specification",
+  "version": "0.1.0",
+  "description": "**Purpose.** A complete, data-driven specification for rebuilding the Old-School RuneScape interface chrome — minimap, tab bar, every side panel, the chat box, context menus, tooltips, cursor, fonts, colors, borders, and",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
